@@ -22,7 +22,7 @@ This spec is inspired by the layout of Fedora bootc images and Fedora live ISO i
 - GRUB2 modules are expected to be in `/usr/lib/grub/i386-pc`.
 - Required executables are `podman`, `mksquashfs`, `xorriso`, `implantisomd5`, `grub2-mkimage`, and `python`.
 - The container image is converted to a squashfs archive and put into `/LiveOS/squashfs.img` in the ISO.
-- Additional configuration can be written into `/usr/lib/bootc-image-builder/iso.yaml` in YAML format. The file currently supports 2 top-level keys:
+- Additional configuration can be written into `/usr/lib/image-builder/bootc/iso.yaml` in YAML format. The file currently supports 2 top-level keys:
   - `label` (string): Label of the ISO
   - `grub2` (object): GRUB2 configuration, supports the following keys:
     - `default` (string): Default menu item
